@@ -1,12 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"
-  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-  xmlns:podcast="https://podcastindex.org/namespace/1.0"
-  xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <title>Daily Mandarin with KB</title>
     <link>https://su-eong-cheah.github.io/daily-mandarin-with-kb/</link>
-    <atom:link href="https://su-eong-cheah.github.io/daily-mandarin-with-kb/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://su-eong-cheah.github.io/daily-mandarin-with-kb/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>A daily Mandarin lesson podcast for travel. Short, realistic dialogue scenes in native Chinese voices, built for an intermediate (HSK 3-4) learner preparing for a trip to China.</description>
     <itunes:author>KB</itunes:author>
@@ -14,19 +11,19 @@
       <itunes:name>KB</itunes:name>
       <itunes:email>su-eong@muse.ai</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://su-eong-cheah.github.io/daily-mandarin-with-kb/cover.jpg"/>
+    <itunes:image href="https://su-eong-cheah.github.io/daily-mandarin-with-kb/cover.jpg" />
     <itunes:category text="Education">
-      <itunes:category text="Language Learning"/>
+      <itunes:category text="Language Learning" />
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
+    <item><title>打车去酒店 — Taxi to the Hotel</title><description>A travel Mandarin scene in native voices: a traveller just landed takes a taxi from the airport to a riverside hotel, puts the luggage in the trunk, checks the meter and the fare, rides through a short detour, asks the driver to pull over at the entrance, and gets an invoice for reimbursement. For an HSK 3-4 learner; transcript page: https://su-eong-cheah.github.io/daily-mandarin-with-kb/ep001.html — the annotated transcript is also in the Mandarin Reader.</description><enclosure url="https://su-eong-cheah.github.io/daily-mandarin-with-kb/ep001.mp3" length="2289045" type="audio/mpeg" /><guid isPermaLink="false">fb1c2cdd-bb4b-4ece-a8d1-014d456cfa69</guid><pubDate>Sat, 12 Dec 2026 05:17:33 -0500</pubDate><podcast:transcript url="https://su-eong-cheah.github.io/daily-mandarin-with-kb/ep001.html" type="text/html" /><itunes:duration>297</itunes:duration><itunes:episodeType>full</itunes:episodeType></item><item>
       <title>在机场买电话卡 — Buying a SIM Card at the Airport</title>
       <description>A travel Mandarin scene in native voices: a traveller who has just landed in China buys a local SIM card at a China Mobile counter, compares tourist data plans, completes passport real-name registration, and sets up dual SIM for the trip. For an HSK 3-4 learner; transcript available in the Mandarin Reader.</description>
-      <enclosure url="https://su-eong-cheah.github.io/daily-mandarin-with-kb/ep000.mp3" length="2799669" type="audio/mpeg"/>
+      <enclosure url="https://su-eong-cheah.github.io/daily-mandarin-with-kb/ep000.mp3" length="2799669" type="audio/mpeg" />
       <guid isPermaLink="false">0a2ef8b5-7dfc-4e58-b833-7e79689a88c8</guid>
       <pubDate>Fri, 11 Dec 2026 17:17:00 -0500</pubDate>
-      <podcast:transcript url="https://su-eong-cheah.github.io/daily-mandarin-with-kb/ep000.html" type="text/html"/>
+      <podcast:transcript url="https://su-eong-cheah.github.io/daily-mandarin-with-kb/ep000.html" type="text/html" />
       <itunes:duration>360</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
