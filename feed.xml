@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" version="2.0">
   <channel>
-    <title>Daily Mandarin with KB</title>
+    <title>Daily Mandarin with Eileen</title>
     <link>https://su-eong-cheah.github.io/daily-mandarin-with-kb/</link>
     <atom:link href="https://su-eong-cheah.github.io/daily-mandarin-with-kb/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>

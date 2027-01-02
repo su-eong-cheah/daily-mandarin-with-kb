@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>Daily Mandarin with KB — 跟读 Drills</title>
+    <title>Daily Mandarin with Eileen — 跟读 Drills</title>
     <link>https://su-eong-cheah.github.io/daily-mandarin-with-kb/</link>
     <atom:link href="https://su-eong-cheah.github.io/daily-mandarin-with-kb/feed-drills.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
-    <description>The listen-and-repeat （跟读） segment from each episode of Daily Mandarin with KB, on its own: just the drill lines with their build-up practice and repeat pauses, for shadowing practice anywhere. Companion to the main show, Daily Mandarin with KB.</description>
+    <description>The listen-and-repeat （跟读） segment from each episode of Daily Mandarin with Eileen, on its own: just the drill lines with their build-up practice and repeat pauses, for shadowing practice anywhere. Companion to the main show, Daily Mandarin with Eileen.</description>
     <itunes:author>KB</itunes:author>
     <itunes:owner>
       <itunes:name>KB</itunes:name>
